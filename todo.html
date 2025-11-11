@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo Form</title>
+    <style>
+        .form-container {
+            margin: 20px;
+        }
+        
+        .form-container form {
+            display: flex;
+            gap: 10px;
+        }
+
+        .form-container input[type="text"] {
+            padding: 8px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            flex-grow: 1;
+        }
+
+        .form-container button {
+            padding: 8px 16px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .form-container button:hover {
+            background-color: #45a049;
+        }
+
+        /* Add these new styles */
+        .table-container {
+            margin: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: white;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        .action-btn {
+            padding: 6px 12px;
+            font-size: 14px;
+            background-color: #ff4444;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .action-btn:hover {
+            background-color: #cc0000;
+        }
+
+        .danger-btn {
+            background-color: crimson;
+            color: #f5f5f5;
+        }
+
+        .add-btn {
+            background-color: skyblue;
+            color: darkslategray;
+        }
+
+        .complete {
+            text-decoration: line-through;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <form id="form" method="post">
+            <input id="form-input" type="text" placeholder="Enter your task">
+            <button type="submit">Add Task</button>
+        </form>
+    </div>
+
+    <!-- Add this new table section -->
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>To-Do</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="todo-table-body">
+                <!-- Table rows will be added dynamically through JavaScript -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
